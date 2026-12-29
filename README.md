@@ -1,5 +1,5 @@
-# connecticut-fqhc-spatial-accessibility
-Healthcare Facility Accessibility: Network vs. Euclidean Spatial Analysis
+# Healthcare Facility Accessibility: Network vs. Euclidean Spatial Analysis
+
 
 An ArcGIS Pro spatial analysis and cartographic project evaluating geographic access to Federally Qualified Health Centers (FQHCs) across Connecticut using U.S. Census American Community Survey (ACS) demographic data and TIGER/Line road network datasets.
 📄 View Full Report & Cartographic Layouts (PDF)
